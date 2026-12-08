@@ -17,7 +17,7 @@ spec:
       containers:
       - name: ml-app
 
-        image: myacr.azurecr.io/ml-app:latest
+        image: mymlacr007.azurecr.io/ml-app:latest
 
         ports:
         - containerPort: 5000
